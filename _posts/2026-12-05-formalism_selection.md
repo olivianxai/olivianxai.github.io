@@ -60,8 +60,12 @@ As noted several times above, existing work compares formal languages using only
 As LLMs take on a larger role in autoformalization, the choice of target formal language can no longer be left to whatever the training data happens to favor. Existing work on adaptive formalism selection is a promising start. However, it relies on shallow descriptions of the candidate languages, evaluates on benchmarks the models have likely already seen, and mixes different layers of formalism in a single comparison. We argue that progress requires a clearer definition of what is being selected: a language, an encoding, or a toolchain. Within each layer, candidates should be compared systematically, covering their overlaps as well as their differences. Only then can we tell whether a model chose a formalism because it fits the problem, or simply because it is the one the model has seen most often. We are currently working on a paper on this topic, so please stay tuned.
 
 ### References
+
 [1] Garavel, H., Ter Beek, M. H., & Van De Pol, J. (2020, August). The 2020 expert survey on formal methods. In International Conference on Formal Methods for Industrial Critical Systems (pp. 3-69). Cham: Springer International Publishing.
+
 [2] Hurley, B., Kotthoff, L., Malitsky, Y., & O’Sullivan, B. (2014, May). Proteus: A hierarchical portfolio of solvers and transformations. In International Conference on Integration of Constraint Programming, Artificial Intelligence, and Operations Research (pp. 301-317). Cham: Springer International Publishing.
+
 [3] Wang, X., Yang, H., Cheng, F., & Liu, F. (2025). Adaptive selection of symbolic languages for improving llm logical reasoning. arXiv preprint arXiv:2510.10703.
+
 [4] Xu, L., Beckmann, P., Valentino, M., & Freitas, A. (2026, March). Adaptive llm-symbolic reasoning via dynamic logical solver composition. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 1187-1208).
 ------
