@@ -38,7 +38,7 @@ Both [3] and [4] rely on existing autoformalization benchmarks. That's understan
 
 ### 3. Conceptual Gaps
 
-We also see broader gaps in these works. First, their descriptions of the candidate formal languages stay at the surface, and they never compare the languages systematically. Second, we believe they mix up different layers of formalism. For example, [3] asks the models to choose among FOL, LP, and SAT, and [4] asks the models to choose among LP, FOL, CSP and SMT. These overlap heavily, and the information in the paper doesn't untangle them. They share logical foundations, their core algorithms overlap, and in modern practice they often blend together. LP, CSP and SAT are also usually seen as frameworks or paradigms rather than "languages." This confusion led us to step back and ask what "formalism" itself should mean.
+We also see broader gaps in these works. First, their descriptions of the candidate formal languages stay at the surface, and they never compare the languages systematically. Second, we believe they mix up different layers of formalism. For example, [3] asks the models to choose among FOL, LP, and SAT, and [4] asks the models to choose among LP, FOL, CSP and SMT. These overlap heavily, and the information in the paper doesn't untangle them. They share logical foundations, their core algorithms overlap, and in modern practice they often blend together. LP (instead of a specific LP such as Prolog), CSP and SAT are also usually seen as frameworks or paradigms rather than "languages." This confusion led us to step back and ask what "formalism" itself should mean. 
 
 
 
