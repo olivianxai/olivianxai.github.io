@@ -48,7 +48,7 @@ To this, we propose some future directions that we think future work in this fie
 
 ### 1. Untangle Different Layers of "Formalism"
 
-Any work on formalism selection should first decide what it means by "formalism" and then choose its candidates to match. One option is to compare formalisms at the language level. In that case, the comparison should cover formal languages such as ASP, FOL, SMT (used for knowledge representation), and Prolog, and it should cover the overlaps among them as well as the differences. Another option is to compare at the encoding level. There the question is whether a problem is better solved when encoded as, say, SAT or CSP, closer to what [2] does. Mixing these layers in one comparison leads to confusion and can produce misleading conclusions.
+Any work on formalism selection should first decide what it means by "formalism" and then choose its candidates to match. One option is to compare formalisms at the language level. In that case, the comparison should cover formal languages such as ASP, FOL, SMT-LIB (used for knowledge representation), and Prolog, and it should cover the overlaps among them as well as the differences. Another option is to compare at the encoding level. There the question is whether a problem is better solved when encoded as, say, SAT or CSP, closer to what [2] does. Mixing these layers in one comparison leads to confusion and can produce misleading conclusions.
 
 ### 2. Deeper and More Systematic Comparisons Among Formal Language
 
