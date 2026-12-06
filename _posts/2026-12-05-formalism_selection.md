@@ -26,7 +26,7 @@ These are the three main reasons we've found it so hard to locate systematic int
 
 Below, I summarize the existing work that we found touches on this question.
 
-Very little work has explored using LLMs to adaptively choose among several candidate formal languages; the main examples are [2] and [3]. We see two weaknesses in both.
+Very little work has explored using LLMs to adaptively choose among several candidate formal languages; the main examples are [3] and [4]. We see two weaknesses in both.
 
 ### 1. Selection Criteria
 
