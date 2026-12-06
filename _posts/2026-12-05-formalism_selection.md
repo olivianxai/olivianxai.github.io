@@ -12,7 +12,7 @@ We first ran into this question while autoformalizing legal documents. We chose 
 
 ### 1. Community Tradition
 
-This is probably the biggest factor, as the anecdote above suggests. When most work in an area uses a particular formal language, especially the foundational work, follow-up research tends to do the same, and newcomers move in the same direction. Over time, most researchers in the field settle on a small set of familiar formalisms. Formal methods are hard to master, so switching from one formal language to another is costly. A researcher who works in a language different from the majority also finds it harder to communicate with peers. Eventually, the early settlers' choice becomes the consensus. As long as it keeps working, the overhead of considering an alternative seems too high to justify.
+This is probably the biggest factor, as the anecdote above suggests. When most work in an area uses a particular formal language, especially the foundational work, follow-up research tends to do the same, and newcomers move in the same direction. Over time, most researchers in the field settle on a small set of familiar formalisms. Formal methods are hard to master, so switching from one formal language to another is costly. A researcher who works in a language different from the majority also finds it harder to communicate with peers. Eventually, the early pioneers' choice becomes the consensus. As long as it keeps working, the overhead of considering an alternative seems too high to justify.
 
 ### 2. Mindset
 
