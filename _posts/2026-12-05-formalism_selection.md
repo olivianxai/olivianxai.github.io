@@ -16,7 +16,7 @@ This is probably the biggest factor, as the anecdote above suggests. When most w
 
 ### 2. Mindset
 
-This insight came from a conversation with a logician who is a friend of our lab. When I asked whether he knew of any guide for selecting the best-fit formalism, he replied: "Why would you expect such a guide to exist? Why not formalize in one language first, and if it stops working, switch to another?" I could list many reasons why that isn't the preferred approach, such as formalizing and then re-formalizing is expensive, so are the maintenance and the errors that come with it (see the overhead discussion above). Still, his answer reveals the underlying mindset: as long as it works, we'll deal with problems when they come up.
+This insight came from a conversation with a logician who is a friend of our lab. When I asked whether he knew of any guide for selecting the best-fit formalism, he replied: "Why would you expect such a guide to exist? Why not formalize in one language that they are familiar with first, and if it stops working, switch to another?" I could list many reasons why that isn't the preferred approach, such as formalizing and then re-formalizing is expensive, so are the maintenance and the errors that come with it. For example, suppose a domain's cases later turn out to need defeasible reasoning, but they were formalized in a language with no native support for it. Those cases would have to be re-formalized, and the need would probably only become clear after the resulting mistakes had already done serious damage. Still, his answer reveals the underlying mindset: as long as it works, we'll deal with problems when they come up.
 
 ### 3. Formal Methods Education
 
