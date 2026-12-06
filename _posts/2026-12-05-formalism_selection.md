@@ -68,4 +68,5 @@ As LLMs take on a larger role in autoformalization, the choice of target formal 
 [3] Wang, X., Yang, H., Cheng, F., & Liu, F. (2025). Adaptive selection of symbolic languages for improving llm logical reasoning. arXiv preprint arXiv:2510.10703.
 
 [4] Xu, L., Beckmann, P., Valentino, M., & Freitas, A. (2026, March). Adaptive llm-symbolic reasoning via dynamic logical solver composition. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 1187-1208).
+
 ------
